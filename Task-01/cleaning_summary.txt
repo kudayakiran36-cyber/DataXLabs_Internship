@@ -1,0 +1,29 @@
+Netflix dataset cleaning summary
+
+Rows in original file: 8807
+Rows in cleaned file: 8807
+Exact duplicate rows removed: 0
+Duration values moved out of rating: 3
+
+Missing values replaced with 'Unknown':
+- director: 2634
+- cast: 825
+- country: 831
+- rating: 7
+- duration: 0
+
+Missing date_added values kept blank: 10
+
+Data types after cleaning:
+show_id                 object
+type                    object
+title                   object
+director                object
+cast                    object
+country                 object
+date_added      datetime64[ns]
+release_year             Int64
+rating                  object
+duration                object
+listed_in               object
+description             object
